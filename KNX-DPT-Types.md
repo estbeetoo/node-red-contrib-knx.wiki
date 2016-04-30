@@ -1,0 +1,1 @@
+Read about supported KNX DPT Types here: [https://github.com/estbeetoo/knx.js/wiki/KNX-DPT-Types](https://github.com/estbeetoo/knx.js/wiki/KNX-DPT-Types)
